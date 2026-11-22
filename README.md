@@ -1,6 +1,6 @@
 # qmem: filament and domain memories for qubit control
 
-Open-source models for a BRAC University (Nano-Bio-AI Lab) project with the University of Cambridge.
+Open-source models for a BRAC University (Nano-Bio-AI Lab) project.
 
 **Main question:** can a MoS2 filament memristor or an HZO ferroelectric domain device hold a qubit's gate voltage at 4 K with added noise below the qubit's intrinsic charge noise, and which one does it better? Alongside it: which quantum sensor can locate a filament inside a vertical 2D memristor?
 
