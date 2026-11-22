@@ -1,0 +1,26 @@
+# Conda environment for the qmem project.
+# Create with:   conda env create -f environment.yml
+# Activate with: conda activate qmem
+name: qmem
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - numba
+  - pandas
+  - h5py
+  - qutip
+  - scikit-fem
+  - emcee
+  - ngspice          # circuit simulator for Verilog-A compact models (via OpenVAF)
+  - jupyterlab
+  - pytest
+  - ruff
+  - pip
+  - pip:
+      - magpylib>=5.0
+      - devsim       # cryogenic TCAD checks (optional)
+      - -e .         # installs this repository's package (qmem) in editable mode

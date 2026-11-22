@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Data: keep folder structure, not large raw files
+data/raw/*
+!data/raw/.gitkeep
+*.h5
+*.hdf5
+
+# Generated outputs
+figures/
+results/
+*.osdi
+*.raw
+
+# Papers (copyrighted PDFs stay out of the repository)
+*.pdf
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

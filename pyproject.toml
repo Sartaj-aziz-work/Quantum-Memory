@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qmem"
+version = "0.1.0"
+description = "Filament and domain memories for qubit control: device models, quantum-sensor forward/inverse models, cryogenic compact models and qubit noise budgets."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sartaj Aziz Turja" }]
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "matplotlib>=3.8",
+  "numba>=0.59",
+  "magpylib>=5.0",
+  "qutip>=5.0",
+  "scikit-fem>=9.0",
+  "emcee>=3.1",
+  "h5py>=3.10",
+  "pandas>=2.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5", "jupyterlab>=4"]
+tcad = ["devsim>=2.8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
