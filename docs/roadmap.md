@@ -4,7 +4,7 @@ Gaps are numbered as in "Final Research Scope: Filament vs Domain Memories for Q
 
 | Gap | Module | Status | Next step |
 |---|---|---|---|
-| 1. No stochastic 2D-memristor model | `devices/filament.py` | OU threshold + volatile filament | Fit to Song 2025 open data; add non-volatile MoS2 mode with compliance-current-dependent retention (Chen 2025) |
+| 1. No stochastic 2D-memristor model | `devices/ecm.py` | hBN (Song 2024 + SI) and MoS₂ (Chen 2025) calibrated with one shared physics model; audit 16/18 (docs/models/) | Multi-filament version for V_hold/RESET spread; MoS₂ SI retention data; cryogenic ion transport (field-driven/tunnelling) |
 | 2. No fast grain → threshold → noise model | `devices/domain.py` | Multi-grain NLS skeleton (placeholder parameters) | Calibrate Ea spread and window to HZO data; check against FerroX |
 | 3. No sensing design rules for vertical filaments | `fields/`, `sensors/` | Biot–Savart filament + leads; shot-noise SNR | Add finite-element current spreading and Joule heating (scikit-fem); full lock-in model |
 | 4. 3D inversion non-unique | `inverse/fit.py` | Least-squares fit of (x0, y0, I) with errors | Bayesian version with emcee; sweep stand-off and noise |
